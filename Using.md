@@ -4,10 +4,10 @@ The ROS Visualization container (RVC) has many capabilities. Once you've started
 > **This section assumes you have already executed the instructions in the Quick Start section or a customized `docker run`.**
 
 The following sections are brief tutorials that adapt existing ROS Tutorials to RVC and showcase the built-in capabilities of RVC. 
-  * [ROS Services ](https://github.com/apexsupplychain/ros-visualization/wiki/Services)
-  * [ROS Topics ](https://github.com/apexsupplychain/ros-visualization/wiki/Topics)
-  * [ROS Gazebo ](https://github.com/apexsupplychain/ros-visualization/wiki/Gazebo)
-  * [ROS Moveit ](https://github.com/apexsupplychain/ros-visualization/wiki/MoveIt)
+  * [ROS Services ](https://github.com/Grendel61/ros-visualization/wiki/Services)
+  * [ROS Topics ](https://github.com/Grendel61/ros-visualization/wiki/Topics)
+  * [ROS Gazebo ](https://github.com/Grendel61/ros-visualization/wiki/Gazebo)
+  * [ROS Moveit ](https://github.com/Grendel61/ros-visualization/wiki/MoveIt)
 
 ## ROS Overview
 <a href="../wiki/pics/rosoverview.png"><img src="../wiki/pics/rosoverview.png" align="center" width="100%" ></a>
