@@ -11,7 +11,7 @@ ROS Visualization is a Docker container so installation and running can happen i
 > - The sudo username/password for the container's Ubuntu OS is `ros/ros`
 > - The default vnc password is `vncpassword`
 >
-3) In a terminal window (e.g. see example below on VSCode) run ROS-Visualization with a detached volume (e.g. -v). Replace `[Path to ROS-source directory]` with the actual local path to your ROS-source repository. 
+3) In a terminal window (e.g. see example below on VSCode) run ROS-Visualization with a detached volume (e.g. -v). Replace `[Path to ROS-source directory]` (i.e. `Users/yourusername/GitHub/robots/`) with the actual local path to _**your**_ ROS-source repository. 
   ```
   docker run -it --rm -p 5901:5901 -p 6901:6901 \
   -e VNC_PW=vncpassword \
