@@ -24,6 +24,35 @@ If you haven't previously Run the container, this first time will download all t
 The end of the run should look like this:
  
   ![](../wiki/pics/ros-visualization-run.jpg)
+```
+
+------------------ start VNC server ------------------------
+remove old vnc locks to be a reattachable container
+start vncserver with param: VNC_COL_DEPTH=24, VNC_RESOLUTION=1920x1080
+...
+start window manager
+...
+
+
+------------------ VNC environment started ------------------
+
+VNCSERVER started on DISPLAY= :1 
+        => connect via VNC viewer with 172.17.0.2:5901
+
+noVNC HTML client started:
+        => connect via http://172.17.0.2:6901/?password=...
+
+
+
+------------------ EXECUTE COMMAND ------------------
+Executing command: 'bash'
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+USER_ID: 1000, GROUP_ID: 1000
+nss_wrapper location: /usr/lib/libnss_wrapper.so
+ros@a9ab12a2d717:~$ 
+```
   
 The container will remain running, so you'll need to attach a new shell to the container to continue the startup process. The easy way to attach a shell is to use the Docker extension in VS Code, and simply right-click on one of the containers in the CONTAINERS panel, and select "Attach shell". 
 
