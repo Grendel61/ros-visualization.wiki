@@ -87,4 +87,4 @@ This will list all your containers. Make a note of the "CONTAINER ID" for your R
 ```
 docker exec -it {ROS Container ID} /bin/sh -c "[ -e /bin/bash ] && /bin/bash || /bin/sh"
 ```
-Replace {ROS Container ID} with the actual ID - should look something like `0bbf554d9c65`. This will place you inside the container as a `root` user. 
+Replace {ROS Container ID} with the actual ID (i.e. `0bbf554d9c65`). This will place you inside the container as a `ros` user. 
