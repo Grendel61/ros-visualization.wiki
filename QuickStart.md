@@ -23,7 +23,6 @@ If you haven't previously Run the container, this first time will download all t
 
 The end of the run should look like this:
  
-  ![](../wiki/pics/ros-visualization-run.jpg)
 ```
 
 ------------------ start VNC server ------------------------
@@ -53,18 +52,8 @@ USER_ID: 1000, GROUP_ID: 1000
 nss_wrapper location: /usr/lib/libnss_wrapper.so
 ros@a9ab12a2d717:~$ 
 ```
-  
-The container will remain running, so you'll need to attach a new shell to the container to continue the startup process. The easy way to attach a shell is to use the Docker extension in VS Code, and simply right-click on one of the containers in the CONTAINERS panel, and select "Attach shell". 
 
-To manually attach a shell, begin by opening a new terminal window. Now enter the following command:
-```
-docker ps -a
-```
-This will list all your containers. Make a note of the "CONTAINER ID" for your ROS container. Now enter:
-```
-docker exec -it {ROS Container ID} /bin/sh -c "[ -e /bin/bash ] && /bin/bash || /bin/sh"
-```
-Replace {ROS Container ID} with the actual ID - should look something like `0bbf554d9c65`. This will place you inside the container as a `root` user. 
+This will place you inside the container logged in as the `ros` user with a password of `ros`
 
 4) Open up the desktop viewer in your browser. Open a browser window. 
 In the URL field enter: 
@@ -85,8 +74,3 @@ vncpassword
 
   ![](../wiki/pics/src-directory.png)
   
-4) Now attach a shell to the running container. Attaching a shell is how you will launch Ros nodes you have already built, or use simulation libraries like Gazebo and MoveIt. 
-
-Start VSCode, if you don't have the VSCode Docker extension, add it. Now in the Containers section (top left), `right click` on the ROS-visualization container you started in the previous steps, and now select Attach Shell. This will place you into a shell inside the container, and from here you can enter ROS oriented commands.
-
-  ![](../wiki/pics/attach-shell.png)
