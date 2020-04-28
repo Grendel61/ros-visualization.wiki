@@ -73,4 +73,18 @@ vncpassword
 6) Ros-source directory (e.g. `src`). The source directory folder on the bottom left of the screen is where your configuration data and code will be stored. At startup unless you've used your Ros-source directory before it will be empty. Here is a Ros-source directory after using Moveit. In this way you can build your Catkin directories for ROS as above so that they will survive exiting the container, and can be under source control. 
 
   ![](../wiki/pics/src-directory.png)
-  
+
+### Attach a Shell
+If you ever need to attach a new shell to the ROS container. 
+
+The simplest way to attach a shell is to use the Docker extension in VS Code. Start VS Code. Go to the Docker extension, and simply right-click on one of the containers in the CONTAINERS panel, you will see a number of Docker actions, like "stop" and "start. Select "Attach shell" you will see a terminal window open, and a you will be inside the container.  
+
+To manually attach a shell, begin by opening a new terminal window. Now enter the following command:
+```
+docker ps -a
+```
+This will list all your containers. Make a note of the "CONTAINER ID" for your ROS container. Now enter:
+```
+docker exec -it {ROS Container ID} /bin/sh -c "[ -e /bin/bash ] && /bin/bash || /bin/sh"
+```
+Replace {ROS Container ID} with the actual ID - should look something like `0bbf554d9c65`. This will place you inside the container as a `root` user. 
