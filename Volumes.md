@@ -44,7 +44,7 @@ Map your group/user to the container retrieve R/W permission to the mounted dire
    --volume /etc/group:/etc/group \
    --volume /etc/shadow:/etc/shadow \
    --volume /home/ros/Desktop:/home/ros/Desktop:rw \
-   grendel61/ros-visualization:latest
+   grendel61/ros-visualization:[Docker_tag]
 ```
 
 
