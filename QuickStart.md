@@ -16,7 +16,7 @@ ROS Visualization is a Docker container so installation and running can happen i
   docker run -it --rm -p 5901:5901 -p 6901:6901 \
   -e VNC_PW=vncpassword \
   -v /[ROS-Source directory]:/home/ros/Desktop/src \
-  grendel61/ros-visualization:latest 
+  grendel61/ros-visualization:[Docker-Tag]
   ```
 
 If you haven't previously Run the container, this first time will download all the images and setup the containers. 
@@ -26,7 +26,7 @@ The end of the run should look like this:
 ```
 
 ------------------ start VNC server ------------------------
-remove old vnc locks to be a reattachable container
+remove old vnc locks to be a re-attachable container
 start vncserver with param: VNC_COL_DEPTH=24, VNC_RESOLUTION=1920x1080
 ...
 start window manager
