@@ -19,21 +19,21 @@ The container has a number of ENV variables that can be overriden in the `docker
 Simply overwrite the value of the environment variable `VNC_PW`. For example in
 the docker run command:
 ```
-    docker run -it -p 5901:5901 -p 6901:6901 -e VNC_PW=vncpassword grendel61/ros-visualization:latest 
+    docker run -it -p 5901:5901 -p 6901:6901 -e VNC_PW=vncpassword grendel61/ros-visualization:[Docker_tag] 
 ```
 ### Override the VNC resolution
 Simply overwrite the value of the environment variable `VNC_RESOLUTION`. For example in
 the docker run command:
 ```
-    docker run -it -p 5901:5901 -p 6901:6901 -e VNC_RESOLUTION=800x600 grendel61/ros-visualization:latest 
+    docker run -it -p 5901:5901 -p 6901:6901 -e VNC_RESOLUTION=800x600 grendel61/ros-visualization:[Docker_tag] 
 ```
 ### Using root (user id `0`)
 Add the `--user` flag to your docker run command:
 ```
-    docker run -it --user root -p 5901:5901 grendel61/ros-visualization:latest 
+    docker run -it --user root -p 5901:5901 grendel61/ros-visualization:[Docker_tag] 
 ```
 ### Using user and group id of host system
 Add the `--user` flag to your docker run command (Note: uid and gui of host system may not able to map with container, which is 1000:1000. If that is the case, check with 3):
 ```
-    docker run -it -p 5901:5901 --user $(id -u):$(id -g) grendel61/ros-visualization:latest 
+    docker run -it -p 5901:5901 --user $(id -u):$(id -g) grendel61/ros-visualization:[Docker_tag] 
 ```
