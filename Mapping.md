@@ -9,13 +9,13 @@ Using these ports involves adding a `-p` argument in your `docker run`
 
 - Run command with mapping to local port `5901` (vnc protocol) and `6901` (vnc web access):
 ```
-      docker run -d -p 5901:5901 -p 6901:6901 grendel61/ros-visualization:latest 
+      docker run -d -p 5901:5901 -p 6901:6901 grendel61/ros-visualization:[Docker_tag] 
 ```
 - If you want to get into the container use interactive mode `-it` and `bash`
 ```      
-      docker run -it -p 5901:5901 -p 6901:6901 grendel61/ros-visualization:latest bash
+      docker run -it -p 5901:5901 -p 6901:6901 grendel61/ros-visualization:[Docker_tag] bash
 ```
 - If you want to connect to tensorboard, run command with mapping to local port `6006`:
 ```      
-      docker run -it -p 5901:5901 -p 6901:6901 -p 6006:6006 grendel61/ros-visualization:latest 
+      docker run -it -p 5901:5901 -p 6901:6901 -p 6006:6006 grendel61/ros-visualization:[Docker_tag]
 ```
