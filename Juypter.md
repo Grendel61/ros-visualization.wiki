@@ -1,7 +1,7 @@
 # Connecting jupyter notebook within container
 - Run command with mapping to local port `8888` (jupyter protocol) and `8888` (host web access):
 ```
-      docker run -d -p 8888:8888 grendel61/ros-visualization:latest 
+      docker run -d -p 8888:8888 grendel61/ros-visualization:[Docker_tag] 
 ```
 - Check your local IP within container using `` $ifconfig``, then you can start up jupyter notebook in container with following command: 
 ```
